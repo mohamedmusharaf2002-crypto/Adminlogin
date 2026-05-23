@@ -1,0 +1,163 @@
+.addstudent {
+  width: 90%;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+}
+
+
+.addstudent h1 {
+  text-align: center;
+  font-size: 42px;
+  color: #111827;
+  margin-bottom: 30px;
+}
+
+
+.addstudent input {
+  width: 180px;
+  padding: 14px;
+  margin: 10px;
+
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+
+  outline: none;
+
+  font-size: 16px;
+
+  transition: 0.3s;
+}
+
+
+.addstudent input:focus {
+  border-color: #2563eb;
+  box-shadow: 0px 0px 5px rgba(37, 99, 235, 0.4);
+}
+
+
+.addstudent button {
+  padding: 14px 24px;
+  margin-left: 10px;
+
+  border: none;
+  border-radius: 10px;
+
+  background-color: #16a34a;
+  color: white;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+
+.addstudent button:hover {
+  background-color: #15803d;
+}
+
+
+table {
+  width: 100%;
+  margin-top: 40px;
+  table-layout: fixed;
+
+  border-collapse: collapse;
+
+  background: #ffffff;
+
+  border-radius: 15px;
+  overflow: hidden;
+
+  box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+}
+
+
+thead {
+  background: #f3f4f6;
+}
+
+
+thead th {
+  padding: 18px;
+  font-size: 18px;
+  color: #111827;
+}
+
+
+tbody td {
+  padding: 18px;
+  text-align: center;
+
+  border-top: 1px solid #e5e7eb;
+}
+
+
+tbody td button {
+  margin: 5px;
+  padding: 10px 18px;
+
+
+  border: none;
+  border-radius: 8px;
+
+  color: white;
+
+  cursor: pointer;
+
+  font-size: 14px;
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+
+
+tbody td button:first-child {
+  background: #2563eb;
+}
+
+
+tbody td button:first-child:hover {
+  background: #1d4ed8;
+
+}
+
+
+tbody td button:last-child {
+  background: #ef4444;
+}
+
+
+tbody td button:last-child:hover {
+  background: #dc2626;
+}
+
+
+@media screen and (max-width: 768px) {
+
+  .addstudent {
+    width: 95%;
+  }
+
+  .addstudent input {
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  .addstudent button {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  table {
+    font-size: 14px;
+  }
+
+  thead th,
+  tbody td {
+    padding: 10px;
+  }
+
+}
